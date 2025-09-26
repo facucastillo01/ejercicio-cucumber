@@ -1,0 +1,351 @@
+[
+  {
+    "description": "  Validar cálculos básicos con transacciones",
+    "elements": [
+      {
+        "description": "",
+        "id": "resumen-financiero;conjunto-mixto-de-transacciones",
+        "keyword": "Scenario",
+        "line": 4,
+        "name": "Conjunto mixto de transacciones",
+        "steps": [
+          {
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "description",
+                      "amount",
+                      "type"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Sueldo",
+                      "6000",
+                      "income"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Renta",
+                      "2000",
+                      "expense"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Freelance",
+                      "1200",
+                      "income"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "tengo transacciones:",
+            "match": {
+              "location": "features\\steps\\financial-steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1320199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 10,
+            "name": "genero el resumen con umbral 1000",
+            "match": {
+              "location": "features\\steps\\financial-steps.js:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1012500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "el balance debe ser 5200",
+            "match": {
+              "location": "features\\steps\\financial-steps.js:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1112300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "el total debe ser 3",
+            "match": {
+              "location": "features\\steps\\financial-steps.js:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 618899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "el promedio de ingresos debe ser 3600",
+            "match": {
+              "location": "features\\steps\\financial-steps.js:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 402399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "el promedio de gastos debe ser 2000",
+            "match": {
+              "location": "features\\steps\\financial-steps.js:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 476400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 15,
+            "name": "hay 2 transacciones grandes",
+            "match": {
+              "location": "features\\steps\\financial-steps.js:25"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 2156400,
+              "error_message": "AssertionError\n    + expected - actual\n\n    -3\n    +2\n\n    at World.<anonymous> (C:\\Users\\Usuario\\Desktop\\ejercicio cucumber\\features\\steps\\financial-steps.js:25:92)"
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "resumen-financiero",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Resumen Financiero",
+    "tags": [],
+    "uri": "features\\financial-summary.feature"
+  },
+  {
+    "description": "  Validar secuencia de estados según sensores y E-stop",
+    "elements": [
+      {
+        "description": "",
+        "id": "ciclo-de-prensa-hidráulica;ciclo-normal",
+        "keyword": "Scenario",
+        "line": 4,
+        "name": "Ciclo normal",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "una prensa lista",
+            "match": {
+              "location": "features\\steps\\prensa-steps.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 449399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "presiono start",
+            "match": {
+              "location": "features\\steps\\prensa-steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 546700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "activo S1",
+            "match": {
+              "location": "features\\steps\\prensa-steps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 416699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "activo S2",
+            "match": {
+              "location": "features\\steps\\prensa-steps.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 221900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "finalizo presión",
+            "match": {
+              "location": "features\\steps\\prensa-steps.js:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 226300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "limpio sensores",
+            "match": {
+              "location": "features\\steps\\prensa-steps.js:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 362800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "debe estar en IDLE",
+            "match": {
+              "location": "features\\steps\\prensa-steps.js:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 318899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "el log incluye AVANCE_RAPIDO, AVANCE_LENTO, PRESION, RETORNO_RAPIDO, IDLE",
+            "match": {
+              "location": "features\\steps\\prensa-steps.js:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3162100
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "ciclo-de-prensa-hidráulica;e-stop-en-avance-rápido",
+        "keyword": "Scenario",
+        "line": 14,
+        "name": "E-stop en avance rápido",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 15,
+            "name": "una prensa lista",
+            "match": {
+              "location": "features\\steps\\prensa-steps.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 158300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "presiono start",
+            "match": {
+              "location": "features\\steps\\prensa-steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 302599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 17,
+            "name": "activo S1",
+            "match": {
+              "location": "features\\steps\\prensa-steps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 219400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 18,
+            "name": "presiono E-stop",
+            "match": {
+              "location": "features\\steps\\prensa-steps.js:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 308700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 19,
+            "name": "el estado es ESTOP",
+            "match": {
+              "location": "features\\steps\\prensa-steps.js:16"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 437300
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "ciclo-de-prensa-hidráulica",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Ciclo de Prensa Hidráulica",
+    "tags": [],
+    "uri": "features\\prensa.feature"
+  }
+]

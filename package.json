@@ -1,0 +1,17 @@
+{
+  "name": "proyecto-bdd-unico",
+  "version": "1.1.0",
+  "description": "Mi propio proyecto BDD con Cucumber: resumen financiero y prensa hidráulica.",
+  "main": "src/index.js",
+  "scripts": {
+     "test": "cucumber-js --format @cucumber/pretty-formatter",
+    "test:finanzas": "cucumber-js features/financial-summary.feature",
+    "test:prensa": "cucumber-js features/prensa.feature",
+    "test:json": "cucumber-js --format json:reports/report.json"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.1.0",
+    "@cucumber/pretty-formatter": "^2.3.0",
+    "chai": "^4.4.1"
+  }
+}

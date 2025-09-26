@@ -1,0 +1,7 @@
+{
+  "default": {
+    "format": ["pretty", "json:reports/cucumber-report.json"],
+    "require": ["features/steps/*.js"],
+    "requireModule": []
+  }
+}
